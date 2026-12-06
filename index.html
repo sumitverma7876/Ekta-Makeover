@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekta Studio — Boutique &amp; Beauty | Hisar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'backdrop': '#0D0C0B',
+        'backdrop-border': '#262320',
+        'surface': '#0F0F10',
+        'on-surface': '#FAFAFA',
+        'on-surface-muted': '#A1A1AA',
+        'surface-card': '#18181B',
+        'on-surface-card': '#FAFAFA',
+        'surface-pill': '#27272A',
+        'on-surface-pill': '#FAFAFA',
+        'hairline': '#2E2E32',
+        'accent': '#F59E0B',
+        'on-accent': '#09090B',
+        'accent-soft': '#FBBF24',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#081C0E',
+        'offer-crimson': '#9F1239',
+        'offer-rose': '#E11D48',
+        'offer-emerald': '#065F46',
+        'offer-teal': '#0D9488',
+        'offer-indigo': '#4338CA',
+        'offer-violet': '#7C3AED',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'headline-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tab-switch': '200ms',
+        'button-press': '150ms',
+      },
+      transitionDelay: {
+        'tab-switch': '0ms',
+        'button-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'tab-switch': 'ease-out',
+        'button-press': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    html, body {
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    .card-fade-in {
+      animation: fadeSlideUp 200ms ease-out forwards;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="bg-backdrop text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent overflow-x-hidden">
+
+  <!-- Centered 430px Mobile-First App Container -->
+  <div class="relative w-full max-w-[430px] mx-auto min-h-[884px] bg-surface md:border-x md:border-backdrop-border flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Sticky Minimal Header (h-14) -->
+    <header class="sticky top-0 z-30 h-14 px-lg bg-surface/95 backdrop-blur border-b border-hairline flex items-center justify-between gap-md">
+      <div class="flex flex-col min-w-0">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface leading-tight">
+          Ekta Studio
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted leading-tight">
+          Hisar • Boutique &amp; Beauty
+        </span>
+      </div>
+
+      <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-header-whatsapp" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-xs h-9 px-3.5 rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-md transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.98] shrink-0">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+        <span data-design-text-token="label-md">WhatsApp</span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-xl px-lg pt-lg pb-3xl">
+
+      <!-- 2. Colorful One-Offer-at-a-Time Banner Carousel -->
+      <section aria-label="Studio Offers Carousel" class="flex flex-col gap-sm">
+        <div id="offer-carousel" class="relative overflow-hidden rounded-xl border border-hairline" role="region" aria-roledescription="carousel" aria-label="Promotional Offers">
+          <div id="offer-track" class="flex transition-transform duration-tab-switch ease-tab-switch">
+
+            <!-- Slide 1: Rich Crimson-Rose Gradient -->
+            <div class="w-full shrink-0 bg-gradient-to-br from-offer-crimson to-offer-rose p-xl flex flex-col justify-between gap-md min-h-[188px]">
+              <div class="flex flex-col gap-sm">
+                <span data-design-text-token="label-md" class="self-start px-2.5 py-xs rounded-md bg-on-surface/15 text-on-surface font-label text-label-md uppercase">
+                  1ST SERVICE OFFER
+                </span>
+                <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance tabular-nums">
+                  Up to 100% OFF
+                </h1>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">
+                  Free starter beauty or tailoring add-on on your first visit.
+                </p>
+              </div>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I%20want%20to%20claim%20the%201st%20Service%20Offer%20(Up%20to%20100%25%20OFF)." target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center min-h-[36px] font-label text-label-md text-on-surface underline underline-offset-4 hover:opacity-90">
+                <span data-design-text-token="label-md">Claim on WhatsApp →</span>
+              </a>
+            </div>
+
+            <!-- Slide 2: Rich Emerald-Teal Gradient -->
+            <div class="w-full shrink-0 bg-gradient-to-br from-offer-emerald to-offer-teal p-xl flex flex-col justify-between gap-md min-h-[188px]">
+              <div class="flex flex-col gap-sm">
+                <span data-design-text-token="label-md" class="self-start px-2.5 py-xs rounded-md bg-on-surface/15 text-on-surface font-label text-label-md uppercase">
+                  2ND SERVICE OFFER
+                </span>
+                <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance tabular-nums">
+                  Up to 50% OFF
+                </h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">
+                  Flat up to 50% off on your second service across any category.
+                </p>
+              </div>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I%20want%20to%20claim%20the%202nd%20Service%20Offer%20(Up%20to%2050%25%20OFF)." target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center min-h-[36px] font-label text-label-md text-on-surface underline underline-offset-4 hover:opacity-90">
+                <span data-design-text-token="label-md">Claim on WhatsApp →</span>
+              </a>
+            </div>
+
+            <!-- Slide 3: Rich Indigo-Violet Gradient -->
+            <div class="w-full shrink-0 bg-gradient-to-br from-offer-indigo to-offer-violet p-xl flex flex-col justify-between gap-md min-h-[188px]">
+              <div class="flex flex-col gap-sm">
+                <span data-design-text-token="label-md" class="self-start px-2.5 py-xs rounded-md bg-on-surface/15 text-on-surface font-label text-label-md uppercase">
+                  REGULAR MEMBER PERKS
+                </span>
+                <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance">
+                  Ongoing Discounts
+                </h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">
+                  Ultra-low prices &amp; regular discounts with high-quality studio finishing.
+                </p>
+              </div>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20please%20tell%20me%20about%20Regular%20Member%20Perks%20and%20ongoing%20discounts." target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center min-h-[36px] font-label text-label-md text-on-surface underline underline-offset-4 hover:opacity-90">
+                <span data-design-text-token="label-md">Ask on WhatsApp →</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Carousel Pagination Dots -->
+        <div class="flex items-center justify-center gap-sm" role="tablist" aria-label="Offer slides">
+          <button type="button" class="offer-dot h-2 w-6 rounded-full bg-accent transition-all duration-tab-switch ease-tab-switch" data-slide="0" aria-label="Offer 1: 1st Service Offer" aria-selected="true"></button>
+          <button type="button" class="offer-dot h-2 w-2 rounded-full bg-hairline transition-all duration-tab-switch ease-tab-switch" data-slide="1" aria-label="Offer 2: 2nd Service Offer" aria-selected="false"></button>
+          <button type="button" class="offer-dot h-2 w-2 rounded-full bg-hairline transition-all duration-tab-switch ease-tab-switch" data-slide="2" aria-label="Offer 3: Regular Member Perks" aria-selected="false"></button>
+        </div>
+      </section>
+
+      <!-- 3. 3-Column Value Strip -->
+      <section aria-label="Studio Highlights" class="grid grid-cols-3 gap-2.5 items-stretch">
+        <div class="rounded-xl bg-surface-card border border-hairline p-md text-center flex flex-col items-center gap-sm">
+          <span class="w-9 h-9 rounded-lg bg-surface-pill flex items-center justify-center text-accent-soft">
+            <i data-lucide="indian-rupee" aria-hidden="true" class="w-[18px] h-[18px]" data-stroke-width="1.75"></i>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">
+              Starting ₹99
+            </p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">
+              Ultra-Low Prices
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-surface-card border border-hairline p-md text-center flex flex-col items-center gap-sm">
+          <span class="w-9 h-9 rounded-lg bg-surface-pill flex items-center justify-center text-accent-soft">
+            <i data-lucide="sparkles" aria-hidden="true" class="w-[18px] h-[18px]" data-stroke-width="1.75"></i>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">
+              High Quality
+            </p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">
+              Neat Finishing
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-surface-card border border-hairline p-md text-center flex flex-col items-center gap-sm">
+          <span class="w-9 h-9 rounded-lg bg-surface-pill flex items-center justify-center text-accent-soft">
+            <i data-lucide="award" aria-hidden="true" class="w-[18px] h-[18px]" data-stroke-width="1.75"></i>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">
+              Skilled Staff
+            </p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">
+              Experienced
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Sticky Category Tabs -->
+      <div class="sticky top-14 z-20 -mx-lg px-lg py-sm bg-surface/95 backdrop-blur border-b border-hairline">
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Service categories" class="h-11 p-1 bg-surface-card border border-hairline rounded-lg grid grid-cols-4 gap-xs">
+            <button type="button" role="tab" id="tab-all" data-category="all" aria-selected="true" aria-controls="service-feed" tabindex="0" class="h-full rounded-md bg-surface-pill text-on-surface font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch flex items-center justify-center">
+              <span data-design-text-token="label-lg">All</span>
+            </button>
+            <button type="button" role="tab" id="tab-suits" data-category="suits" aria-selected="false" aria-controls="service-feed" tabindex="-1" class="h-full rounded-md text-on-surface-muted font-label text-label-sm transition-colors duration-tab-switch ease-tab-switch hover:text-on-surface flex items-center justify-center">
+              <span data-design-text-token="label-sm">Suits</span>
+            </button>
+            <button type="button" role="tab" id="tab-mehndi" data-category="mehndi" aria-selected="false" aria-controls="service-feed" tabindex="-1" class="h-full rounded-md text-on-surface-muted font-label text-label-sm transition-colors duration-tab-switch ease-tab-switch hover:text-on-surface flex items-center justify-center">
+              <span data-design-text-token="label-sm">Mehndi</span>
+            </button>
+            <button type="button" role="tab" id="tab-makeup" data-category="makeup" aria-selected="false" aria-controls="service-feed" tabindex="-1" class="h-full rounded-md text-on-surface-muted font-label text-label-sm transition-colors duration-tab-switch ease-tab-switch hover:text-on-surface flex items-center justify-center">
+              <span data-design-text-token="label-sm">Makeup</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Service Showcase Cards (Single-Column Feed — 9 Cards Total) -->
+      <section aria-label="Service Catalog" id="service-feed" role="tabpanel" aria-labelledby="tab-all" class="flex flex-col gap-lg">
+
+        <!-- SUITS 1: Regular Suit Stitching -->
+        <article data-service-category="suits" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="suit1.webp" alt="Regular Suit Stitching — daily-wear cotton and rayon suits" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-hairline text-on-surface font-label text-label-md">
+                Regular
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹199
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Regular Suit Stitching
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Simple daily-wear cotton &amp; rayon suits with neat, flattering fitting.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Regular%20Suit%20Stitching%20(Starting%20%E2%82%B9199).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- SUITS 2: Premium Suit Stitching -->
+        <article data-service-category="suits" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="suit2.png" alt="Premium Suit Stitching — lining, Punjabi suits and custom neck designs" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md">
+                Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹349
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Premium Suit Stitching
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Lining (aster) suits, Punjabi suits, pant-plaza &amp; custom neck designs.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Premium%20Suit%20Stitching%20(Starting%20%E2%82%B9349).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- SUITS 3: Extra Premium Suit & Ethnic -->
+        <article data-service-category="suits" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="suit3.png" alt="Extra Premium Suit and Ethnic — Anarkali, sharara, lehenga and padded blouses" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-accent text-on-accent font-label text-label-md">
+                Extra Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹599
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Extra Premium Suit &amp; Ethnic
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Heavy party wear, Anarkali, sharara, lehenga &amp; padded designer blouses.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Extra%20Premium%20Suit%20%26%20Ethnic%20(Starting%20%E2%82%B9599).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MEHNDI 4: Regular Mehndi -->
+        <article data-service-category="mehndi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="mehndi1.png" alt="Regular Mehndi — minimal Arabic or festive strip" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-hairline text-on-surface font-label text-label-md">
+                Regular
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹99
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Regular Mehndi
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Clean, minimal Arabic or single-hand festive strip with rich dark stain.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Regular%20Mehndi%20(Starting%20%E2%82%B999).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MEHNDI 5: Premium Mehndi -->
+        <article data-service-category="mehndi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="mehndi2.png" alt="Premium Mehndi — detailed front and back full-hand patterns" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md">
+                Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹299
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Premium Mehndi
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Intricate front &amp; back full-hand Arabic or traditional festive patterns.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Premium%20Mehndi%20(Starting%20%E2%82%B9299).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MEHNDI 6: Extra Premium Bridal Mehndi -->
+        <article data-service-category="mehndi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="mehndi3.png" alt="Extra Premium Bridal Mehndi — full-arm and leg intricate bridal mehndi" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-accent text-on-accent font-label text-label-md">
+                Extra Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹999
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Extra Premium Bridal Mehndi
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Detailed full-arm &amp; leg bridal, engagement, or Karwa Chauth mehndi.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Extra%20Premium%20Bridal%20Mehndi%20(Starting%20%E2%82%B9999).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MAKEUP 7: Regular Makeup -->
+        <article data-service-category="makeup" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="makeup1.png" alt="Regular Makeup — soft glamorous day or party makeup" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-hairline text-on-surface font-label text-label-md">
+                Regular
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹299
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Regular Makeup
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Soft glamorous day/party makeup or instant glow cleanup with threading.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Regular%20Makeup%20(Starting%20%E2%82%B9299).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MAKEUP 8: Premium Makeup -->
+        <article data-service-category="makeup" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="makeup2.png" alt="Premium Makeup — HD party and engagement makeup with hairstyling" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md">
+                Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹699
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Premium Makeup
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Long-lasting HD party &amp; engagement makeup with hairstyling &amp; draping.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Premium%20Makeup%20(Starting%20%E2%82%B9699).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- MAKEUP 9: Extra Premium Bridal Makeup -->
+        <article data-service-category="makeup" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-xl bg-surface-card border border-hairline overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-surface-pill overflow-hidden">
+            <img src="makeup3.png" alt="Extra Premium Bridal Makeup — complete bridal and reception makeover" class="w-full h-full object-cover object-top" onerror="this.style.display=&#39;none&#39;; this.parentElement.classList.add(&#39;bg-gradient-to-br&#39;,&#39;from-surface-pill&#39;,&#39;to-surface-card&#39;);">
+            <div class="absolute inset-x-0 top-0 p-md flex items-center justify-between gap-sm bg-gradient-to-b from-surface/75 to-transparent">
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-accent text-on-accent font-label text-label-md">
+                Extra Premium
+              </span>
+              <span data-design-text-token="label-md" class="px-2.5 py-xs rounded-md bg-surface/90 border border-accent/40 text-accent-soft font-label text-label-md tabular-nums">
+                Starting ₹1,999
+              </span>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Extra Premium Bridal Makeup
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Complete bridal &amp; reception HD/airbrush makeover with full styling.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I&#39;m%20interested%20in%20Extra%20Premium%20Bridal%20Makeup%20(Starting%20%E2%82%B91%2C999).%20Please%20share%20more%20details%20and%20offers." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full h-11 inline-flex items-center justify-center gap-sm px-lg rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-lg transition-colors duration-button-press ease-button-press hover:brightness-95 active:scale-[0.99]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- 7. Compact Studio Footer -->
+      <footer class="mt-sm py-2xl px-lg pb-3xl border-t border-hairline flex flex-col gap-xs text-center">
+        <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">
+          Ekta Boutique &amp; Beauty Studio • Hisar, Haryana
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+          Open Daily: 8:00 AM – 10:00 PM
+        </p>
+        <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" data-design-text-token="label-md" class="font-label text-label-md text-accent-soft hover:underline tabular-nums mt-xs">
+          Direct WhatsApp: +91 81688 51770
+        </a>
+      </footer>
+
+    </main>
+
+    <!-- 6. Floating WhatsApp Pill -->
+    <div class="fixed bottom-lg inset-x-0 z-50 pointer-events-none">
+      <div class="w-full max-w-[430px] mx-auto px-lg flex justify-end">
+        <a href="https://wa.me/918168851770?text=Hi%20Ekta%20Studio%2C%20I%20have%20a%20question%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp +91 81688 51770" class="pointer-events-auto inline-flex items-center gap-sm h-12 px-xl rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg shadow-lg transition-transform duration-button-press ease-button-press hover:brightness-95 active:scale-[0.98]">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current shrink-0"><path d="M12.03 2a9.94 9.94 0 0 0-8.49 15.13L2 22l5.02-1.48A9.94 9.94 0 1 0 12.03 2Zm0 18.14a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.98.88.89-2.91-.19-.31A8.2 8.2 0 1 1 12.03 20.14Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"></path></svg>
+          <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons({ attrs: { 'stroke-width': 2 } });
+      }
+
+      // Category Tabs
+      const tabs = Array.from(document.querySelectorAll('[role="tab"][data-category]'));
+      const cards = Array.from(document.querySelectorAll('.service-card'));
+      const feed = document.getElementById('service-feed');
+
+      function selectCategory(category, activeTab) {
+        tabs.forEach((tab) => {
+          const isSelected = tab === activeTab;
+          tab.setAttribute('aria-selected', String(isSelected));
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            tab.classList.remove('text-on-surface-muted', 'text-label-sm');
+            tab.classList.add('bg-surface-pill', 'text-on-surface', 'text-label-lg');
+          } else {
+            tab.classList.remove('bg-surface-pill', 'text-on-surface', 'text-label-lg');
+            tab.classList.add('text-on-surface-muted', 'text-label-sm');
+          }
+        });
+
+        if (feed && activeTab) {
+          feed.setAttribute('aria-labelledby', activeTab.id);
+        }
+
+        cards.forEach((card) => {
+          const cardCategory = card.getAttribute('data-service-category');
+          const shouldShow = category === 'all' || cardCategory === category;
+          if (shouldShow) {
+            card.classList.remove('hidden', 'card-fade-in');
+            void card.offsetWidth;
+            card.classList.add('card-fade-in');
+          } else {
+            card.classList.add('hidden');
+            card.classList.remove('card-fade-in');
+          }
+        });
+      }
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => {
+          selectCategory(tab.getAttribute('data-category'), tab);
+        });
+
+        tab.addEventListener('keydown', (e) => {
+          let nextIndex = null;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          if (e.key === 'Home') nextIndex = 0;
+          if (e.key === 'End') nextIndex = tabs.length - 1;
+          if (nextIndex !== null) {
+            e.preventDefault();
+            tabs[nextIndex].focus();
+            selectCategory(tabs[nextIndex].getAttribute('data-category'), tabs[nextIndex]);
+          }
+        });
+      });
+
+      // Interactive Offer Carousel (auto-advance 4s, dots, touch swipe)
+      const offerCarousel = document.getElementById('offer-carousel');
+      const offerTrack = document.getElementById('offer-track');
+      const offerDots = Array.from(document.querySelectorAll('.offer-dot'));
+      const totalSlides = offerDots.length;
+      let currentSlide = 0;
+      let autoTimer = null;
+
+      function goToSlide(index) {
+        currentSlide = (index + totalSlides) % totalSlides;
+        if (offerTrack) {
+          offerTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+        offerDots.forEach((dot, idx) => {
+          const active = idx === currentSlide;
+          dot.setAttribute('aria-selected', String(active));
+          if (active) {
+            dot.classList.remove('w-2', 'bg-hairline');
+            dot.classList.add('w-6', 'bg-accent');
+          } else {
+            dot.classList.remove('w-6', 'bg-accent');
+            dot.classList.add('w-2', 'bg-hairline');
+          }
+        });
+      }
+
+      function startAutoAdvance() {
+        stopAutoAdvance();
+        autoTimer = window.setInterval(() => goToSlide(currentSlide + 1), 4000);
+      }
+
+      function stopAutoAdvance() {
+        if (autoTimer) {
+          window.clearInterval(autoTimer);
+          autoTimer = null;
+        }
+      }
+
+      offerDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          goToSlide(Number(dot.getAttribute('data-slide')));
+          startAutoAdvance();
+        });
+      });
+
+      if (offerCarousel) {
+        let touchStartX = 0;
+        offerCarousel.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+          stopAutoAdvance();
+        }, { passive: true });
+        offerCarousel.addEventListener('touchend', (e) => {
+          const deltaX = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(deltaX) > 40) {
+            goToSlide(deltaX < 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+          startAutoAdvance();
+        }, { passive: true });
+        offerCarousel.addEventListener('mouseenter', stopAutoAdvance);
+        offerCarousel.addEventListener('mouseleave', startAutoAdvance);
+      }
+
+      startAutoAdvance();
+    });
+  </script>
+
+
+</body></html>
